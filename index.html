@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<header>
+        <h1>Padaria</h1>
+</header>
+<body>
+    <main>
+    <h2>Cardápio</h2>
+        <section class="cont-1">
+            <div class="produtos">
+                <div class="card">
+                    <img src="https://static.itdg.com.br/images/640-400/42e28a7f3e9dae13f81dbda9ff4fc76a/bolo-de-laranja-de-liquidificador.jpg" hrel="Bolo-de-laranja" width="150px">
+                    <h3>Bolo de Laranja</h3>
+                    <p>R$ 15,00</p>
+                    <button onclick="fazerPedido('Bolo de Laranja', 15)">
+                        Fazer Pedido
+                    </button>
+                </div>
+                  <div class="card">
+                    <img src="https://guiadacozinha.com.br/wp-content/uploads/2019/07/bolinhadepaodequeijo.webp" hrel="Pão-de-queijo" width="150px">
+                    <h3>Pão de Queijo</h3>
+                    <p>R$ 3,00</p>
+                    <button onclick="fazerPedido('Pão de queijo', 3)">
+                        Fazer Pedido
+                    </button>
+                </div>
+                <div class="card">
+                    <img src="https://renata.com.br/images/receitas/680/renata-imagem-receitas-bolo-de-chocolate-simples-e-facil-de-liquidificador-1-sm.jpg" hrel="Bolo-de-chocolate" width="150px">
+                    <h3>Bolo de Chocolate</h3>
+                    <p>R$ 18,00</p>
+                    <button onclick="fazerPedido('Bolo de Chocolate', 18)">
+                        Fazer Pedido
+                    </button>
+                </div>
+                 <div class="card">
+                    <img src="https://nacolher.com/wp-content/uploads/2025/10/pao-doce-com-creme.jpg" hrel="Pão-doce" width="150px">
+                    <h3>Pão doce</h3>
+                    <p>R$ 2,00</p>
+                    <button onclick="fazerPedido('Pão doce', 2)">
+                        Fazer Pedido
+                    </button>
+                 </div>
+                 <div class="card">
+                    <img src="https://static.wixstatic.com/media/8024f8_bac82cd0e1fd46a4966ef91db685dbf9~mv2.jpg/v1/fill/w_568,h_378,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/8024f8_bac82cd0e1fd46a4966ef91db685dbf9~mv2.jpg" hrel="Pão-Francês" width="150px">
+                    <h3>Pão Francês</h3>
+                    <p>R$ 0,50</p>
+                    <button onclick="fazerPedido('Pão Francês', 0.50)">
+                        Fazer Pedido
+                    </button>
+                 </div>
+            </section>
+            <section class="cont">
+                 <div class="card">
+                    <img src="https://www.examinaregv.com.br/images_noticia/20190527080335.jpg" hrel="Suco-maracuja" width="150px">
+                    <h3>Suco de Maracujá</h3>
+                    <p>R$ 15,00</p>
+                    <button onclick="fazerPedido('Suco de Maracujá', 15)">
+                        Fazer Pedido
+                    </button>
+                 </div>
+                 <div class="card">
+                    <img src="https://www.pensamentoverde.com.br/wp-content/uploads/2024/08/240.jpg" hrel="Agua" width="150px">
+                    <h3>Água</h3>
+                    <p>R$ 5,00</p>
+                    <button onclick="fazerPedido('Água', 5)">
+                        Fazer Pedido
+                    </button>
+                 </div>
+                 <div class="card">
+                    <img src="https://vidavg.com.br/wp-content/uploads/2021/06/historia_do_cafe-968x660-1.jpg" hrel="Café" width="150px">
+                    <h3>Café</h3>
+                    <p>R$ 3,00</p>
+                    <button onclick="fazerPedido('Café', 3)">
+                        Fazer Pedido
+                    </button>
+                 </div>
+                 <div class="card">
+                    <img src="https://s2-receitas.glbimg.com/S_6ri7_v413tt2dHYZADhgjYv7Y=/1366x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_1f540e0b94d8437dbbc39d567a1dee68/internal_photos/bs/2025/K/T/Ak2FANSmawga889th08w/coxinha-pratica.jpg" hrel="Coxinha" width="150px">
+                    <h3>Coxinha</h3>
+                    <p>R$ 6,00</p>
+                    <button onclick="fazerPedido('Café', 6)">
+                        Fazer Pedido
+                    </button>
+                </div>
+                 <div class="card">
+                    <img src="https://sarahsvegankitchen.com/wp-content/uploads/2024/05/Vegan-Croissants-1.jpg" hrel="Croissant" width="150px">
+                    <h3>Croissant</h3>
+                    <p>R$ 7,00</p>
+                    <button onclick="fazerPedido('Croissant', 7)">
+                        Fazer Pedido
+                    </button>
+                </div>
+        </section>
+        <section class="container">
+            <p id="contador">Total de pedidos: 0</p>
+            <p id="faturamento">Faturamento: R$ 0,00</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
